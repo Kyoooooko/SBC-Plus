@@ -1,0 +1,9 @@
+source;share/sbc_plus_retrieval/hook/pythonpath.ps1
+source;share/sbc_plus_retrieval/hook/pythonpath.dsv
+source;share/sbc_plus_retrieval/hook/pythonpath.sh
+source;share/sbc_plus_retrieval/hook/ament_prefix_path.ps1
+source;share/sbc_plus_retrieval/hook/ament_prefix_path.dsv
+source;share/sbc_plus_retrieval/hook/ament_prefix_path.sh
+source;../../build/sbc_plus_retrieval/share/sbc_plus_retrieval/hook/pythonpath_develop.ps1
+source;../../build/sbc_plus_retrieval/share/sbc_plus_retrieval/hook/pythonpath_develop.dsv
+source;../../build/sbc_plus_retrieval/share/sbc_plus_retrieval/hook/pythonpath_develop.sh

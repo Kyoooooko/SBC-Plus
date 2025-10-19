@@ -1,0 +1,210 @@
+[0.000000] (-) TimerEvent: {}
+[0.000733] (-) JobUnselected: {'identifier': 'sbc_plus_backend'}
+[0.000827] (-) JobUnselected: {'identifier': 'sbc_plus_bringup'}
+[0.000867] (-) JobUnselected: {'identifier': 'sbc_plus_frontend'}
+[0.000923] (-) JobUnselected: {'identifier': 'sbc_plus_matcher'}
+[0.000959] (-) JobUnselected: {'identifier': 'sbc_plus_retrieval'}
+[0.000996] (sbc_plus_msgs) JobQueued: {'identifier': 'sbc_plus_msgs', 'dependencies': OrderedDict()}
+[0.001051] (sbc_plus_msgs) JobStarted: {'identifier': 'sbc_plus_msgs'}
+[0.009730] (sbc_plus_msgs) JobProgress: {'identifier': 'sbc_plus_msgs', 'progress': 'cmake'}
+[0.010139] (sbc_plus_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/user/ws/src/sbc_plus_msgs', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/user/ws/install/sbc_plus_msgs'], 'cwd': '/home/user/ws/build/sbc_plus_msgs', 'env': OrderedDict([('HOSTNAME', 'vegeta'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/user'), ('OLDPWD', '/home/user/ws/install'), ('ROS_PYTHON_VERSION', '3'), ('_colcon_cd_root', '/home/user/ws'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/user/ws/build/sbc_plus_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.054739] (sbc_plus_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099817] (-) TimerEvent: {}
+[0.101460] (sbc_plus_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.107535] (sbc_plus_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.161974] (sbc_plus_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.170128] (sbc_plus_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.170314] (sbc_plus_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.170790] (sbc_plus_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.173496] (sbc_plus_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199916] (-) TimerEvent: {}
+[0.237329] (sbc_plus_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.244258] (sbc_plus_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.244585] (sbc_plus_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.245453] (sbc_plus_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.248093] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300017] (-) TimerEvent: {}
+[0.369131] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.400105] (-) TimerEvent: {}
+[0.429315] (sbc_plus_msgs) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.456105] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.459825] (sbc_plus_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.466785] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.500222] (-) TimerEvent: {}
+[0.509427] (sbc_plus_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.540959] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.569559] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.599752] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.600285] (-) TimerEvent: {}
+[0.700496] (-) TimerEvent: {}
+[0.800806] (-) TimerEvent: {}
+[0.871026] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.900923] (-) TimerEvent: {}
+[1.001176] (-) TimerEvent: {}
+[1.101459] (-) TimerEvent: {}
+[1.144705] (sbc_plus_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.201547] (-) TimerEvent: {}
+[1.301828] (-) TimerEvent: {}
+[1.402134] (-) TimerEvent: {}
+[1.502384] (-) TimerEvent: {}
+[1.541447] (sbc_plus_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.601967] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.602452] (-) TimerEvent: {}
+[1.614947] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.672159] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.672462] (sbc_plus_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.672609] (sbc_plus_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.672735] (sbc_plus_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.690584] (sbc_plus_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.702558] (-) TimerEvent: {}
+[1.802863] (-) TimerEvent: {}
+[1.836595] (sbc_plus_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.887823] (sbc_plus_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[1.902977] (-) TimerEvent: {}
+[1.903514] (sbc_plus_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/user/ws/build/sbc_plus_msgs\n'}
+[1.911964] (sbc_plus_msgs) CommandEnded: {'returncode': 0}
+[1.912532] (sbc_plus_msgs) JobProgress: {'identifier': 'sbc_plus_msgs', 'progress': 'build'}
+[1.913415] (sbc_plus_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/ws/build/sbc_plus_msgs', '--', '-j8', '-l8'], 'cwd': '/home/user/ws/build/sbc_plus_msgs', 'env': OrderedDict([('HOSTNAME', 'vegeta'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/user'), ('OLDPWD', '/home/user/ws/install'), ('ROS_PYTHON_VERSION', '3'), ('_colcon_cd_root', '/home/user/ws'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/user/ws/build/sbc_plus_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.946786] (sbc_plus_msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.956165] (sbc_plus_msgs) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.003061] (-) TimerEvent: {}
+[2.103307] (-) TimerEvent: {}
+[2.203552] (-) TimerEvent: {}
+[2.303799] (-) TimerEvent: {}
+[2.404058] (-) TimerEvent: {}
+[2.420889] (sbc_plus_msgs) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_c.dir/rosidl_generator_c/sbc_plus_msgs/msg/detail/keyframe__functions.c.o\x1b[0m\n'}
+[2.421965] (sbc_plus_msgs) StdoutLine: {'line': b'[  5%] Built target sbc_plus_msgs__cpp\n'}
+[2.423348] (sbc_plus_msgs) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_c.dir/rosidl_generator_c/sbc_plus_msgs/msg/detail/retrieval_candidate__functions.c.o\x1b[0m\n'}
+[2.423608] (sbc_plus_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_c.dir/rosidl_generator_c/sbc_plus_msgs/msg/detail/loop_constraint__functions.c.o\x1b[0m\n'}
+[2.423736] (sbc_plus_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_c.dir/rosidl_generator_c/sbc_plus_msgs/msg/detail/bev_grid__functions.c.o\x1b[0m\n'}
+[2.432519] (sbc_plus_msgs) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.433746] (sbc_plus_msgs) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.434575] (sbc_plus_msgs) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[2.504156] (-) TimerEvent: {}
+[2.604385] (-) TimerEvent: {}
+[2.704647] (-) TimerEvent: {}
+[2.804896] (-) TimerEvent: {}
+[2.812775] (sbc_plus_msgs) StdoutLine: {'line': b'[ 18%] \x1b[32m\x1b[1mLinking C shared library libsbc_plus_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[2.872458] (sbc_plus_msgs) StdoutLine: {'line': b'[ 18%] Built target sbc_plus_msgs__rosidl_generator_c\n'}
+[2.883754] (sbc_plus_msgs) StdoutLine: {'line': b'[ 20%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[2.884928] (sbc_plus_msgs) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.885638] (sbc_plus_msgs) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.904986] (-) TimerEvent: {}
+[2.921593] (sbc_plus_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/sbc_plus_msgs/msg/retrieval_candidate__type_support.cpp.o\x1b[0m\n'}
+[2.921885] (sbc_plus_msgs) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/sbc_plus_msgs/msg/keyframe__type_support.cpp.o\x1b[0m\n'}
+[2.931253] (sbc_plus_msgs) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/sbc_plus_msgs/msg/loop_constraint__type_support.cpp.o\x1b[0m\n'}
+[2.941002] (sbc_plus_msgs) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/sbc_plus_msgs/msg/detail/keyframe__type_support.cpp.o\x1b[0m\n'}
+[3.005071] (-) TimerEvent: {}
+[3.016036] (sbc_plus_msgs) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/sbc_plus_msgs/msg/detail/dds_fastrtps/keyframe__type_support.cpp.o\x1b[0m\n'}
+[3.105178] (-) TimerEvent: {}
+[3.205966] (-) TimerEvent: {}
+[3.306204] (-) TimerEvent: {}
+[3.375680] (sbc_plus_msgs) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/sbc_plus_msgs/msg/keyframe__type_support.cpp.o\x1b[0m\n'}
+[3.406292] (-) TimerEvent: {}
+[3.493164] (sbc_plus_msgs) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/sbc_plus_msgs/msg/detail/keyframe__type_support.c.o\x1b[0m\n'}
+[3.506411] (-) TimerEvent: {}
+[3.506602] (sbc_plus_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/sbc_plus_msgs/msg/detail/keyframe__type_support_c.cpp.o\x1b[0m\n'}
+[3.606498] (-) TimerEvent: {}
+[3.693772] (sbc_plus_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/sbc_plus_msgs/msg/retrieval_candidate__type_support.cpp.o\x1b[0m\n'}
+[3.706706] (-) TimerEvent: {}
+[3.760013] (sbc_plus_msgs) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/sbc_plus_msgs/msg/detail/retrieval_candidate__type_support.c.o\x1b[0m\n'}
+[3.787273] (sbc_plus_msgs) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/sbc_plus_msgs/msg/loop_constraint__type_support.cpp.o\x1b[0m\n'}
+[3.806819] (-) TimerEvent: {}
+[3.824592] (sbc_plus_msgs) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/sbc_plus_msgs/msg/detail/loop_constraint__type_support.c.o\x1b[0m\n'}
+[3.876139] (sbc_plus_msgs) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/sbc_plus_msgs/msg/detail/bev_grid__type_support.c.o\x1b[0m\n'}
+[3.901440] (sbc_plus_msgs) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/sbc_plus_msgs/msg/bev_grid__type_support.cpp.o\x1b[0m\n'}
+[3.906925] (-) TimerEvent: {}
+[3.940716] (sbc_plus_msgs) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking C shared library libsbc_plus_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[3.951868] (sbc_plus_msgs) StdoutLine: {'line': b'[ 52%] \x1b[32m\x1b[1mLinking CXX shared library libsbc_plus_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[4.007117] (-) TimerEvent: {}
+[4.034244] (sbc_plus_msgs) StdoutLine: {'line': b'[ 52%] Built target sbc_plus_msgs__rosidl_typesupport_c\n'}
+[4.036656] (sbc_plus_msgs) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/sbc_plus_msgs/msg/detail/dds_fastrtps/retrieval_candidate__type_support.cpp.o\x1b[0m\n'}
+[4.036916] (sbc_plus_msgs) StdoutLine: {'line': b'[ 54%] Built target sbc_plus_msgs__rosidl_typesupport_introspection_c\n'}
+[4.044716] (sbc_plus_msgs) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/sbc_plus_msgs/msg/detail/dds_fastrtps/loop_constraint__type_support.cpp.o\x1b[0m\n'}
+[4.047009] (sbc_plus_msgs) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/sbc_plus_msgs/msg/detail/retrieval_candidate__type_support_c.cpp.o\x1b[0m\n'}
+[4.070367] (sbc_plus_msgs) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/sbc_plus_msgs/msg/bev_grid__type_support.cpp.o\x1b[0m\n'}
+[4.088749] (sbc_plus_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/sbc_plus_msgs/msg/detail/loop_constraint__type_support_c.cpp.o\x1b[0m\n'}
+[4.107138] (-) TimerEvent: {}
+[4.207761] (-) TimerEvent: {}
+[4.241573] (sbc_plus_msgs) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/sbc_plus_msgs/msg/detail/retrieval_candidate__type_support.cpp.o\x1b[0m\n'}
+[4.307873] (-) TimerEvent: {}
+[4.338009] (sbc_plus_msgs) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/sbc_plus_msgs/msg/detail/dds_fastrtps/bev_grid__type_support.cpp.o\x1b[0m\n'}
+[4.345558] (sbc_plus_msgs) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/sbc_plus_msgs/msg/detail/bev_grid__type_support_c.cpp.o\x1b[0m\n'}
+[4.407977] (-) TimerEvent: {}
+[4.507193] (sbc_plus_msgs) StdoutLine: {'line': b'[ 69%] \x1b[32m\x1b[1mLinking CXX shared library libsbc_plus_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[4.508045] (-) TimerEvent: {}
+[4.575949] (sbc_plus_msgs) StdoutLine: {'line': b'[ 69%] Built target sbc_plus_msgs__rosidl_typesupport_cpp\n'}
+[4.584524] (sbc_plus_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/sbc_plus_msgs/msg/detail/loop_constraint__type_support.cpp.o\x1b[0m\n'}
+[4.586273] (sbc_plus_msgs) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/sbc_plus_msgs/msg/detail/bev_grid__type_support.cpp.o\x1b[0m\n'}
+[4.608157] (-) TimerEvent: {}
+[4.708455] (-) TimerEvent: {}
+[4.808741] (-) TimerEvent: {}
+[4.880790] (sbc_plus_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libsbc_plus_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[4.909109] (-) TimerEvent: {}
+[4.980036] (sbc_plus_msgs) StdoutLine: {'line': b'[ 74%] Built target sbc_plus_msgs__rosidl_typesupport_fastrtps_c\n'}
+[4.981958] (sbc_plus_msgs) StdoutLine: {'line': b'[ 76%] \x1b[32m\x1b[1mLinking CXX shared library libsbc_plus_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[5.009196] (-) TimerEvent: {}
+[5.063702] (sbc_plus_msgs) StdoutLine: {'line': b'[ 76%] Built target sbc_plus_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[5.096086] (sbc_plus_msgs) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX shared library libsbc_plus_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[5.109297] (-) TimerEvent: {}
+[5.164159] (sbc_plus_msgs) StdoutLine: {'line': b'[ 78%] Built target sbc_plus_msgs__rosidl_typesupport_introspection_cpp\n'}
+[5.180291] (sbc_plus_msgs) StdoutLine: {'line': b'[ 78%] Built target sbc_plus_msgs\n'}
+[5.196988] (sbc_plus_msgs) StdoutLine: {'line': b'[ 80%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[5.209400] (-) TimerEvent: {}
+[5.309631] (-) TimerEvent: {}
+[5.409859] (-) TimerEvent: {}
+[5.510092] (-) TimerEvent: {}
+[5.610344] (-) TimerEvent: {}
+[5.710620] (-) TimerEvent: {}
+[5.810863] (-) TimerEvent: {}
+[5.884242] (sbc_plus_msgs) StdoutLine: {'line': b'[ 80%] Built target sbc_plus_msgs__py\n'}
+[5.900582] (sbc_plus_msgs) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_py.dir/rosidl_generator_py/sbc_plus_msgs/msg/_loop_constraint_s.c.o\x1b[0m\n'}
+[5.900872] (sbc_plus_msgs) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_py.dir/rosidl_generator_py/sbc_plus_msgs/msg/_retrieval_candidate_s.c.o\x1b[0m\n'}
+[5.901034] (sbc_plus_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_py.dir/rosidl_generator_py/sbc_plus_msgs/msg/_keyframe_s.c.o\x1b[0m\n'}
+[5.901199] (sbc_plus_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_py.dir/rosidl_generator_py/sbc_plus_msgs/msg/_bev_grid_s.c.o\x1b[0m\n'}
+[5.910959] (-) TimerEvent: {}
+[6.011301] (-) TimerEvent: {}
+[6.112027] (-) TimerEvent: {}
+[6.212307] (-) TimerEvent: {}
+[6.312858] (-) TimerEvent: {}
+[6.413573] (-) TimerEvent: {}
+[6.422090] (sbc_plus_msgs) StdoutLine: {'line': b'[ 89%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/sbc_plus_msgs/libsbc_plus_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[6.507223] (sbc_plus_msgs) StdoutLine: {'line': b'[ 89%] Built target sbc_plus_msgs__rosidl_generator_py\n'}
+[6.513686] (-) TimerEvent: {}
+[6.523315] (sbc_plus_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/sbc_plus_msgs/_sbc_plus_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[6.523535] (sbc_plus_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/sbc_plus_msgs/_sbc_plus_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[6.523660] (sbc_plus_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/sbc_plus_msgs/_sbc_plus_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[6.613818] (-) TimerEvent: {}
+[6.656225] (sbc_plus_msgs) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/sbc_plus_msgs/sbc_plus_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.656464] (sbc_plus_msgs) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/sbc_plus_msgs/sbc_plus_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.656768] (sbc_plus_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/sbc_plus_msgs/sbc_plus_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[6.697214] (sbc_plus_msgs) StdoutLine: {'line': b'[100%] Built target sbc_plus_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[6.697970] (sbc_plus_msgs) StdoutLine: {'line': b'[100%] Built target sbc_plus_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[6.698535] (sbc_plus_msgs) StdoutLine: {'line': b'[100%] Built target sbc_plus_msgs__rosidl_typesupport_c__pyext\n'}
+[6.708146] (sbc_plus_msgs) CommandEnded: {'returncode': 0}
+[6.708856] (sbc_plus_msgs) JobProgress: {'identifier': 'sbc_plus_msgs', 'progress': 'install'}
+[6.713917] (-) TimerEvent: {}
+[6.716062] (sbc_plus_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/user/ws/build/sbc_plus_msgs'], 'cwd': '/home/user/ws/build/sbc_plus_msgs', 'env': OrderedDict([('HOSTNAME', 'vegeta'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/user'), ('OLDPWD', '/home/user/ws/install'), ('ROS_PYTHON_VERSION', '3'), ('_colcon_cd_root', '/home/user/ws'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('DISPLAY', ':1'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/user/ws/build/sbc_plus_msgs'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.721923] (sbc_plus_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.722378] (sbc_plus_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[6.722712] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/ament_index/resource_index/package_run_dependencies/sbc_plus_msgs\n'}
+[6.729609] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/ament_index/resource_index/parent_prefix_path/sbc_plus_msgs\n'}
+[6.736163] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/environment/ament_prefix_path.sh\n'}
+[6.743321] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/environment/ament_prefix_path.dsv\n'}
+[6.750030] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/environment/path.sh\n'}
+[6.756776] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/environment/path.dsv\n'}
+[6.763365] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/local_setup.bash\n'}
+[6.769967] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/local_setup.sh\n'}
+[6.777827] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/local_setup.zsh\n'}
+[6.784381] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/local_setup.dsv\n'}
+[6.791308] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/package.dsv\n'}
+[6.798035] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/ament_index/resource_index/packages/sbc_plus_msgs\n'}
+[6.804671] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[6.811871] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[6.814020] (-) TimerEvent: {}
+[6.818722] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/cmake/sbc_plus_msgsConfig.cmake\n'}
+[6.825446] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/cmake/sbc_plus_msgsConfig-version.cmake\n'}
+[6.832951] (sbc_plus_msgs) StdoutLine: {'line': b'-- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/package.xml\n'}
+[6.842074] (sbc_plus_msgs) CommandEnded: {'returncode': 0}
+[6.875171] (sbc_plus_msgs) JobEnded: {'identifier': 'sbc_plus_msgs', 'rc': 0}
+[6.875724] (-) EventReactorShutdown: {}

@@ -1,0 +1,129 @@
+[0.010s] Invoking command in '/home/user/ws/build/sbc_plus_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/user/ws/src/sbc_plus_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/ws/install/sbc_plus_msgs
+[0.054s] -- The C compiler identification is GNU 11.4.0
+[0.101s] -- The CXX compiler identification is GNU 11.4.0
+[0.107s] -- Detecting C compiler ABI info
+[0.161s] -- Detecting C compiler ABI info - done
+[0.169s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.169s] -- Detecting C compile features
+[0.170s] -- Detecting C compile features - done
+[0.173s] -- Detecting CXX compiler ABI info
+[0.236s] -- Detecting CXX compiler ABI info - done
+[0.243s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.244s] -- Detecting CXX compile features
+[0.244s] -- Detecting CXX compile features - done
+[0.247s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.368s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.428s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.455s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.459s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.466s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.508s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.540s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.569s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.599s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.870s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.144s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.540s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.601s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.614s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.671s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.671s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.672s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.672s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.690s] -- Found PythonExtra: .so  
+[1.836s] -- Configuring done
+[1.887s] -- Generating done
+[1.903s] -- Build files have been written to: /home/user/ws/build/sbc_plus_msgs
+[1.911s] Invoked command in '/home/user/ws/build/sbc_plus_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/user/ws/src/sbc_plus_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/ws/install/sbc_plus_msgs
+[1.913s] Invoking command in '/home/user/ws/build/sbc_plus_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/user/ws/build/sbc_plus_msgs -- -j8 -l8
+[1.946s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.955s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.420s] [  5%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_c.dir/rosidl_generator_c/sbc_plus_msgs/msg/detail/keyframe__functions.c.o[0m
+[2.421s] [  5%] Built target sbc_plus_msgs__cpp
+[2.422s] [  7%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_c.dir/rosidl_generator_c/sbc_plus_msgs/msg/detail/retrieval_candidate__functions.c.o[0m
+[2.423s] [ 10%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_c.dir/rosidl_generator_c/sbc_plus_msgs/msg/detail/loop_constraint__functions.c.o[0m
+[2.423s] [ 10%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_c.dir/rosidl_generator_c/sbc_plus_msgs/msg/detail/bev_grid__functions.c.o[0m
+[2.432s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.433s] [ 14%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.434s] [ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.812s] [ 18%] [32m[1mLinking C shared library libsbc_plus_msgs__rosidl_generator_c.so[0m
+[2.872s] [ 18%] Built target sbc_plus_msgs__rosidl_generator_c
+[2.883s] [ 20%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.884s] [ 21%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.885s] [ 23%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.921s] [ 25%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/sbc_plus_msgs/msg/retrieval_candidate__type_support.cpp.o[0m
+[2.921s] [ 27%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/sbc_plus_msgs/msg/keyframe__type_support.cpp.o[0m
+[2.930s] [ 29%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/sbc_plus_msgs/msg/loop_constraint__type_support.cpp.o[0m
+[2.940s] [ 30%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/sbc_plus_msgs/msg/detail/keyframe__type_support.cpp.o[0m
+[3.015s] [ 32%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/sbc_plus_msgs/msg/detail/dds_fastrtps/keyframe__type_support.cpp.o[0m
+[3.375s] [ 34%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/sbc_plus_msgs/msg/keyframe__type_support.cpp.o[0m
+[3.492s] [ 36%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/sbc_plus_msgs/msg/detail/keyframe__type_support.c.o[0m
+[3.506s] [ 38%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/sbc_plus_msgs/msg/detail/keyframe__type_support_c.cpp.o[0m
+[3.693s] [ 40%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/sbc_plus_msgs/msg/retrieval_candidate__type_support.cpp.o[0m
+[3.759s] [ 41%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/sbc_plus_msgs/msg/detail/retrieval_candidate__type_support.c.o[0m
+[3.786s] [ 43%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/sbc_plus_msgs/msg/loop_constraint__type_support.cpp.o[0m
+[3.824s] [ 45%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/sbc_plus_msgs/msg/detail/loop_constraint__type_support.c.o[0m
+[3.875s] [ 47%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/sbc_plus_msgs/msg/detail/bev_grid__type_support.c.o[0m
+[3.901s] [ 49%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/sbc_plus_msgs/msg/bev_grid__type_support.cpp.o[0m
+[3.940s] [ 50%] [32m[1mLinking C shared library libsbc_plus_msgs__rosidl_typesupport_introspection_c.so[0m
+[3.951s] [ 52%] [32m[1mLinking CXX shared library libsbc_plus_msgs__rosidl_typesupport_c.so[0m
+[4.033s] [ 52%] Built target sbc_plus_msgs__rosidl_typesupport_c
+[4.036s] [ 54%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/sbc_plus_msgs/msg/detail/dds_fastrtps/retrieval_candidate__type_support.cpp.o[0m
+[4.036s] [ 54%] Built target sbc_plus_msgs__rosidl_typesupport_introspection_c
+[4.044s] [ 56%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/sbc_plus_msgs/msg/detail/dds_fastrtps/loop_constraint__type_support.cpp.o[0m
+[4.046s] [ 58%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/sbc_plus_msgs/msg/detail/retrieval_candidate__type_support_c.cpp.o[0m
+[4.069s] [ 60%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/sbc_plus_msgs/msg/bev_grid__type_support.cpp.o[0m
+[4.088s] [ 61%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/sbc_plus_msgs/msg/detail/loop_constraint__type_support_c.cpp.o[0m
+[4.241s] [ 63%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/sbc_plus_msgs/msg/detail/retrieval_candidate__type_support.cpp.o[0m
+[4.337s] [ 65%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/sbc_plus_msgs/msg/detail/dds_fastrtps/bev_grid__type_support.cpp.o[0m
+[4.345s] [ 67%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/sbc_plus_msgs/msg/detail/bev_grid__type_support_c.cpp.o[0m
+[4.506s] [ 69%] [32m[1mLinking CXX shared library libsbc_plus_msgs__rosidl_typesupport_cpp.so[0m
+[4.575s] [ 69%] Built target sbc_plus_msgs__rosidl_typesupport_cpp
+[4.584s] [ 70%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/sbc_plus_msgs/msg/detail/loop_constraint__type_support.cpp.o[0m
+[4.585s] [ 72%] [32mBuilding CXX object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/sbc_plus_msgs/msg/detail/bev_grid__type_support.cpp.o[0m
+[4.880s] [ 74%] [32m[1mLinking CXX shared library libsbc_plus_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[4.979s] [ 74%] Built target sbc_plus_msgs__rosidl_typesupport_fastrtps_c
+[4.981s] [ 76%] [32m[1mLinking CXX shared library libsbc_plus_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.063s] [ 76%] Built target sbc_plus_msgs__rosidl_typesupport_fastrtps_cpp
+[5.095s] [ 78%] [32m[1mLinking CXX shared library libsbc_plus_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[5.163s] [ 78%] Built target sbc_plus_msgs__rosidl_typesupport_introspection_cpp
+[5.179s] [ 78%] Built target sbc_plus_msgs
+[5.196s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.883s] [ 80%] Built target sbc_plus_msgs__py
+[5.900s] [ 81%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_py.dir/rosidl_generator_py/sbc_plus_msgs/msg/_loop_constraint_s.c.o[0m
+[5.900s] [ 83%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_py.dir/rosidl_generator_py/sbc_plus_msgs/msg/_retrieval_candidate_s.c.o[0m
+[5.900s] [ 87%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_py.dir/rosidl_generator_py/sbc_plus_msgs/msg/_keyframe_s.c.o[0m
+[5.900s] [ 87%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_generator_py.dir/rosidl_generator_py/sbc_plus_msgs/msg/_bev_grid_s.c.o[0m
+[6.421s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/sbc_plus_msgs/libsbc_plus_msgs__rosidl_generator_py.so[0m
+[6.506s] [ 89%] Built target sbc_plus_msgs__rosidl_generator_py
+[6.522s] [ 94%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/sbc_plus_msgs/_sbc_plus_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[6.523s] [ 94%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/sbc_plus_msgs/_sbc_plus_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[6.523s] [ 94%] [32mBuilding C object CMakeFiles/sbc_plus_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/sbc_plus_msgs/_sbc_plus_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[6.655s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/sbc_plus_msgs/sbc_plus_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.655s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/sbc_plus_msgs/sbc_plus_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.656s] [100%] [32m[1mLinking C shared library rosidl_generator_py/sbc_plus_msgs/sbc_plus_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.696s] [100%] Built target sbc_plus_msgs__rosidl_typesupport_introspection_c__pyext
+[6.697s] [100%] Built target sbc_plus_msgs__rosidl_typesupport_fastrtps_c__pyext
+[6.698s] [100%] Built target sbc_plus_msgs__rosidl_typesupport_c__pyext
+[6.707s] Invoked command in '/home/user/ws/build/sbc_plus_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/user/ws/build/sbc_plus_msgs -- -j8 -l8
+[6.716s] Invoking command in '/home/user/ws/build/sbc_plus_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/user/ws/build/sbc_plus_msgs
+[6.721s] -- Install configuration: ""
+[6.721s] -- Execute custom install script
+[6.722s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/ament_index/resource_index/package_run_dependencies/sbc_plus_msgs
+[6.729s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/ament_index/resource_index/parent_prefix_path/sbc_plus_msgs
+[6.735s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/environment/ament_prefix_path.sh
+[6.742s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/environment/ament_prefix_path.dsv
+[6.749s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/environment/path.sh
+[6.756s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/environment/path.dsv
+[6.762s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/local_setup.bash
+[6.769s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/local_setup.sh
+[6.777s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/local_setup.zsh
+[6.783s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/local_setup.dsv
+[6.790s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/package.dsv
+[6.797s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/ament_index/resource_index/packages/sbc_plus_msgs
+[6.804s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/cmake/rosidl_cmake-extras.cmake
+[6.811s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.818s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/cmake/sbc_plus_msgsConfig.cmake
+[6.824s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/cmake/sbc_plus_msgsConfig-version.cmake
+[6.832s] -- Symlinking: /home/user/ws/install/sbc_plus_msgs/share/sbc_plus_msgs/package.xml
+[6.841s] Invoked command in '/home/user/ws/build/sbc_plus_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/user/ws/build/sbc_plus_msgs

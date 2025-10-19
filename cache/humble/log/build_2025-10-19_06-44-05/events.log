@@ -1,0 +1,8 @@
+[0.000000] (-) TimerEvent: {}
+[0.000183] (-) JobUnselected: {'identifier': 'sbc_plus_backend'}
+[0.000293] (-) JobUnselected: {'identifier': 'sbc_plus_bringup'}
+[0.000354] (-) JobUnselected: {'identifier': 'sbc_plus_frontend'}
+[0.000444] (-) JobUnselected: {'identifier': 'sbc_plus_interfaces'}
+[0.000464] (-) JobUnselected: {'identifier': 'sbc_plus_matcher'}
+[0.000480] (-) JobUnselected: {'identifier': 'sbc_plus_retrieval'}
+[0.000514] (-) EventReactorShutdown: {}

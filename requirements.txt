@@ -1,0 +1,9 @@
+opencv-python>=4.8
+numpy
+torch
+torchvision
+lightglue @ git+https://github.com/cvg/LightGlue
+# optional, later when upgrading GPU:
+# roma @ git+https://github.com/Parskatt/RoMa
+# dkm @ git+https://github.com/Parskatt/DKM
+# gtsam (use system install with python wrappers if available)

@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating sbc_plus_retrieval.egg-info
+writing sbc_plus_retrieval.egg-info/PKG-INFO
+writing dependency_links to sbc_plus_retrieval.egg-info/dependency_links.txt
+writing entry points to sbc_plus_retrieval.egg-info/entry_points.txt
+writing requirements to sbc_plus_retrieval.egg-info/requires.txt
+writing top-level names to sbc_plus_retrieval.egg-info/top_level.txt
+writing manifest file 'sbc_plus_retrieval.egg-info/SOURCES.txt'
+reading manifest file 'sbc_plus_retrieval.egg-info/SOURCES.txt'
+writing manifest file 'sbc_plus_retrieval.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/user/ws/install/sbc_plus_retrieval/lib/python3.10/site-packages/sbc-plus-retrieval.egg-link (link to .)
+Installing retrieval_node script to /home/user/ws/install/sbc_plus_retrieval/lib/{sbc_plus_retrieval}
+
+Installed /home/user/ws/build/sbc_plus_retrieval
+running symlink_data
+creating /home/user/ws/install/sbc_plus_retrieval/share/ament_index
+creating /home/user/ws/install/sbc_plus_retrieval/share/ament_index/resource_index
+creating /home/user/ws/install/sbc_plus_retrieval/share/ament_index/resource_index/packages
+symbolically linking /home/user/ws/build/sbc_plus_retrieval/resource/sbc_plus_retrieval -> /home/user/ws/install/sbc_plus_retrieval/share/ament_index/resource_index/packages
+symbolically linking /home/user/ws/build/sbc_plus_retrieval/package.xml -> /home/user/ws/install/sbc_plus_retrieval/share/sbc_plus_retrieval

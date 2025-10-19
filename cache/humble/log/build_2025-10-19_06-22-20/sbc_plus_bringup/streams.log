@@ -1,0 +1,23 @@
+[0.510s] Invoking command in '/home/user/ws/build/sbc_plus_bringup': AMENT_PREFIX_PATH=/home/user/ws/install/sbc_plus_retrieval:/home/user/ws/install/sbc_plus_matcher:/home/user/ws/install/sbc_plus_frontend:/home/user/ws/install/sbc_plus_backend:/home/user/ws/install/sbc_plus_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/ws/install/sbc_plus_msgs PYTHONPATH=/home/user/ws/build/sbc_plus_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ws/install/sbc_plus_bringup/lib/python3.10/site-packages:/home/user/ws/build/sbc_plus_retrieval:/home/user/ws/install/sbc_plus_retrieval/lib/python3.10/site-packages:/home/user/ws/build/sbc_plus_matcher:/home/user/ws/install/sbc_plus_matcher/lib/python3.10/site-packages:/home/user/ws/build/sbc_plus_frontend:/home/user/ws/install/sbc_plus_frontend/lib/python3.10/site-packages:/home/user/ws/build/sbc_plus_backend:/home/user/ws/install/sbc_plus_backend/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/ws/build/sbc_plus_bringup/build --no-deps symlink_data
+[0.739s] running develop
+[0.853s] running egg_info
+[0.853s] writing sbc_plus_bringup.egg-info/PKG-INFO
+[0.853s] writing dependency_links to sbc_plus_bringup.egg-info/dependency_links.txt
+[0.854s] writing entry points to sbc_plus_bringup.egg-info/entry_points.txt
+[0.854s] writing requirements to sbc_plus_bringup.egg-info/requires.txt
+[0.854s] writing top-level names to sbc_plus_bringup.egg-info/top_level.txt
+[0.855s] reading manifest file 'sbc_plus_bringup.egg-info/SOURCES.txt'
+[0.856s] writing manifest file 'sbc_plus_bringup.egg-info/SOURCES.txt'
+[0.857s] running build_ext
+[0.857s] Creating /home/user/ws/install/sbc_plus_bringup/lib/python3.10/site-packages/sbc-plus-bringup.egg-link (link to .)
+[0.858s] 
+[0.858s] Installed /home/user/ws/build/sbc_plus_bringup
+[0.858s] running symlink_data
+[0.858s] creating /home/user/ws/install/sbc_plus_bringup/share/ament_index
+[0.858s] creating /home/user/ws/install/sbc_plus_bringup/share/ament_index/resource_index
+[0.858s] creating /home/user/ws/install/sbc_plus_bringup/share/ament_index/resource_index/packages
+[0.859s] symbolically linking /home/user/ws/build/sbc_plus_bringup/resource/sbc_plus_bringup -> /home/user/ws/install/sbc_plus_bringup/share/ament_index/resource_index/packages
+[0.859s] symbolically linking /home/user/ws/build/sbc_plus_bringup/package.xml -> /home/user/ws/install/sbc_plus_bringup/share/sbc_plus_bringup
+[0.859s] creating /home/user/ws/install/sbc_plus_bringup/share/sbc_plus_bringup/launch
+[0.859s] symbolically linking /home/user/ws/build/sbc_plus_bringup/launch/sbc_plus_pipeline.launch.py -> /home/user/ws/install/sbc_plus_bringup/share/sbc_plus_bringup/launch
+[0.882s] Invoked command in '/home/user/ws/build/sbc_plus_bringup' returned '0': AMENT_PREFIX_PATH=/home/user/ws/install/sbc_plus_retrieval:/home/user/ws/install/sbc_plus_matcher:/home/user/ws/install/sbc_plus_frontend:/home/user/ws/install/sbc_plus_backend:/home/user/ws/install/sbc_plus_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/ws/install/sbc_plus_msgs PYTHONPATH=/home/user/ws/build/sbc_plus_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ws/install/sbc_plus_bringup/lib/python3.10/site-packages:/home/user/ws/build/sbc_plus_retrieval:/home/user/ws/install/sbc_plus_retrieval/lib/python3.10/site-packages:/home/user/ws/build/sbc_plus_matcher:/home/user/ws/install/sbc_plus_matcher/lib/python3.10/site-packages:/home/user/ws/build/sbc_plus_frontend:/home/user/ws/install/sbc_plus_frontend/lib/python3.10/site-packages:/home/user/ws/build/sbc_plus_backend:/home/user/ws/install/sbc_plus_backend/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/ws/build/sbc_plus_bringup/build --no-deps symlink_data

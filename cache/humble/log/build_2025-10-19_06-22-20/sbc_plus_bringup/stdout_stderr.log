@@ -1,0 +1,21 @@
+running develop
+running egg_info
+writing sbc_plus_bringup.egg-info/PKG-INFO
+writing dependency_links to sbc_plus_bringup.egg-info/dependency_links.txt
+writing entry points to sbc_plus_bringup.egg-info/entry_points.txt
+writing requirements to sbc_plus_bringup.egg-info/requires.txt
+writing top-level names to sbc_plus_bringup.egg-info/top_level.txt
+reading manifest file 'sbc_plus_bringup.egg-info/SOURCES.txt'
+writing manifest file 'sbc_plus_bringup.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/user/ws/install/sbc_plus_bringup/lib/python3.10/site-packages/sbc-plus-bringup.egg-link (link to .)
+
+Installed /home/user/ws/build/sbc_plus_bringup
+running symlink_data
+creating /home/user/ws/install/sbc_plus_bringup/share/ament_index
+creating /home/user/ws/install/sbc_plus_bringup/share/ament_index/resource_index
+creating /home/user/ws/install/sbc_plus_bringup/share/ament_index/resource_index/packages
+symbolically linking /home/user/ws/build/sbc_plus_bringup/resource/sbc_plus_bringup -> /home/user/ws/install/sbc_plus_bringup/share/ament_index/resource_index/packages
+symbolically linking /home/user/ws/build/sbc_plus_bringup/package.xml -> /home/user/ws/install/sbc_plus_bringup/share/sbc_plus_bringup
+creating /home/user/ws/install/sbc_plus_bringup/share/sbc_plus_bringup/launch
+symbolically linking /home/user/ws/build/sbc_plus_bringup/launch/sbc_plus_pipeline.launch.py -> /home/user/ws/install/sbc_plus_bringup/share/sbc_plus_bringup/launch

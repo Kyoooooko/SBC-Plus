@@ -1,0 +1,3 @@
+[console_scripts]
+backend_node = sbc_plus_backend.backend_node:main
+

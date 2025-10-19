@@ -1,0 +1,3 @@
+[console_scripts]
+matcher_node = sbc_plus_matcher.matcher_node:main
+

@@ -1,0 +1,3 @@
+[console_scripts]
+retrieval_node = sbc_plus_retrieval.retrieval_node:main
+

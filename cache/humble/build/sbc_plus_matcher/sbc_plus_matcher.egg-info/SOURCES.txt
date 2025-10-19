@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+resource/sbc_plus_matcher
+sbc_plus_matcher/__init__.py
+sbc_plus_matcher/lightglue_runner.py
+sbc_plus_matcher/loftr_runner.py
+sbc_plus_matcher/matcher_node.py
+sbc_plus_matcher/pose_est.py
+sbc_plus_matcher.egg-info/PKG-INFO
+sbc_plus_matcher.egg-info/SOURCES.txt
+sbc_plus_matcher.egg-info/dependency_links.txt
+sbc_plus_matcher.egg-info/entry_points.txt
+sbc_plus_matcher.egg-info/requires.txt
+sbc_plus_matcher.egg-info/top_level.txt
+sbc_plus_matcher.egg-info/zip-safe

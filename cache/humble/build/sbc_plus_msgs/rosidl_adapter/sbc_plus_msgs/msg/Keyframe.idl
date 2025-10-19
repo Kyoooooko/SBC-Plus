@@ -1,0 +1,42 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from sbc_plus_msgs/msg/Keyframe.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseWithCovariance.idl"
+#include "nav_msgs/msg/Odometry.idl"
+#include "sensor_msgs/msg/Image.idl"
+#include "sensor_msgs/msg/Imu.idl"
+#include "sensor_msgs/msg/NavSatFix.idl"
+#include "std_msgs/msg/Header.idl"
+
+module sbc_plus_msgs {
+  module msg {
+    typedef float float__9[9];
+    typedef float float__16[16];
+    struct Keyframe {
+      std_msgs::msg::Header header;
+
+      sensor_msgs::msg::Image image;
+
+      sensor_msgs::msg::Image depth;
+
+      @verbatim (language="comment", text=
+        "from VIO/odom")
+      geometry_msgs::msg::PoseWithCovariance pose_initial;
+
+      @verbatim (language="comment", text=
+        "raw odom stamped")
+      nav_msgs::msg::Odometry odom;
+
+      sensor_msgs::msg::Imu imu_mean;
+
+      sensor_msgs::msg::NavSatFix gps;
+
+      float__9 k;
+
+      float__16 t_cam_imu;
+
+      boolean is_uav;
+    };
+  };
+};

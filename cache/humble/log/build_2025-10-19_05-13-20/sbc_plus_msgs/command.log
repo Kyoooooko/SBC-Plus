@@ -1,0 +1,2 @@
+Invoking command in '/home/user/ws/build/sbc_plus_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/user/ws/src/sbc_plus_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/ws/install/sbc_plus_msgs
+Invoked command in '/home/user/ws/build/sbc_plus_msgs' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/user/ws/src/sbc_plus_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/user/ws/install/sbc_plus_msgs

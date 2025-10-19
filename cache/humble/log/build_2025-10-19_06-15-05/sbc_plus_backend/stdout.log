@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating sbc_plus_backend.egg-info
+writing sbc_plus_backend.egg-info/PKG-INFO
+writing dependency_links to sbc_plus_backend.egg-info/dependency_links.txt
+writing entry points to sbc_plus_backend.egg-info/entry_points.txt
+writing requirements to sbc_plus_backend.egg-info/requires.txt
+writing top-level names to sbc_plus_backend.egg-info/top_level.txt
+writing manifest file 'sbc_plus_backend.egg-info/SOURCES.txt'
+reading manifest file 'sbc_plus_backend.egg-info/SOURCES.txt'
+writing manifest file 'sbc_plus_backend.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/user/ws/install/sbc_plus_backend/lib/python3.10/site-packages/sbc-plus-backend.egg-link (link to .)
+Installing backend_node script to /home/user/ws/install/sbc_plus_backend/lib/{sbc_plus_backend}
+
+Installed /home/user/ws/build/sbc_plus_backend
+running symlink_data
+creating /home/user/ws/install/sbc_plus_backend/share/ament_index
+creating /home/user/ws/install/sbc_plus_backend/share/ament_index/resource_index
+creating /home/user/ws/install/sbc_plus_backend/share/ament_index/resource_index/packages
+symbolically linking /home/user/ws/build/sbc_plus_backend/resource/sbc_plus_backend -> /home/user/ws/install/sbc_plus_backend/share/ament_index/resource_index/packages
+symbolically linking /home/user/ws/build/sbc_plus_backend/package.xml -> /home/user/ws/install/sbc_plus_backend/share/sbc_plus_backend

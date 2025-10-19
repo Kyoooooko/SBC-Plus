@@ -1,0 +1,24 @@
+[0.464s] Invoking command in '/home/user/ws/build/sbc_plus_backend': AMENT_PREFIX_PATH=/home/user/ws/install/sbc_plus_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/ws/install/sbc_plus_msgs PYTHONPATH=/home/user/ws/build/sbc_plus_backend/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ws/install/sbc_plus_backend/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/ws/build/sbc_plus_backend/build --no-deps symlink_data
+[0.691s] running develop
+[0.797s] running egg_info
+[0.797s] creating sbc_plus_backend.egg-info
+[0.797s] writing sbc_plus_backend.egg-info/PKG-INFO
+[0.797s] writing dependency_links to sbc_plus_backend.egg-info/dependency_links.txt
+[0.798s] writing entry points to sbc_plus_backend.egg-info/entry_points.txt
+[0.798s] writing requirements to sbc_plus_backend.egg-info/requires.txt
+[0.798s] writing top-level names to sbc_plus_backend.egg-info/top_level.txt
+[0.798s] writing manifest file 'sbc_plus_backend.egg-info/SOURCES.txt'
+[0.799s] reading manifest file 'sbc_plus_backend.egg-info/SOURCES.txt'
+[0.799s] writing manifest file 'sbc_plus_backend.egg-info/SOURCES.txt'
+[0.801s] running build_ext
+[0.801s] Creating /home/user/ws/install/sbc_plus_backend/lib/python3.10/site-packages/sbc-plus-backend.egg-link (link to .)
+[0.801s] Installing backend_node script to /home/user/ws/install/sbc_plus_backend/lib/{sbc_plus_backend}
+[0.802s] 
+[0.802s] Installed /home/user/ws/build/sbc_plus_backend
+[0.802s] running symlink_data
+[0.802s] creating /home/user/ws/install/sbc_plus_backend/share/ament_index
+[0.802s] creating /home/user/ws/install/sbc_plus_backend/share/ament_index/resource_index
+[0.802s] creating /home/user/ws/install/sbc_plus_backend/share/ament_index/resource_index/packages
+[0.802s] symbolically linking /home/user/ws/build/sbc_plus_backend/resource/sbc_plus_backend -> /home/user/ws/install/sbc_plus_backend/share/ament_index/resource_index/packages
+[0.802s] symbolically linking /home/user/ws/build/sbc_plus_backend/package.xml -> /home/user/ws/install/sbc_plus_backend/share/sbc_plus_backend
+[0.822s] Invoked command in '/home/user/ws/build/sbc_plus_backend' returned '0': AMENT_PREFIX_PATH=/home/user/ws/install/sbc_plus_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/ws/install/sbc_plus_msgs PYTHONPATH=/home/user/ws/build/sbc_plus_backend/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/ws/install/sbc_plus_backend/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/ws/build/sbc_plus_backend/build --no-deps symlink_data

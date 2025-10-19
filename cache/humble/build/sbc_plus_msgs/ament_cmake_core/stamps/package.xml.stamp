@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>sbc_plus_msgs</name>
+  <version>0.0.1</version>
+  <description>Messages for SBC++ pipeline</description>
+  <maintainer email="ee223103@meiji.ac.jp">Kyoko Iwashita</maintainer>
+  <license>MIT</license>
+  <!-- build tools -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+  <!-- interface generators at build time -->
+  <build_depend>rosidl_default_generators</build_depend>
+  <!-- runtime of generated interfaces -->
+  <exec_depend>rosidl_default_runtime</exec_depend>
+  <!-- message deps -->
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+    <member_of_group>rosidl_interface_packages</member_of_group>
+  </export>
+</package>

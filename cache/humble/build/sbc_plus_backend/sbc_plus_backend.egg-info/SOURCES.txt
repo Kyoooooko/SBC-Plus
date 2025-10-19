@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+resource/sbc_plus_backend
+sbc_plus_backend/__init__.py
+sbc_plus_backend/backend_node.py
+sbc_plus_backend/factor_graph.py
+sbc_plus_backend/io.py
+sbc_plus_backend.egg-info/PKG-INFO
+sbc_plus_backend.egg-info/SOURCES.txt
+sbc_plus_backend.egg-info/dependency_links.txt
+sbc_plus_backend.egg-info/entry_points.txt
+sbc_plus_backend.egg-info/requires.txt
+sbc_plus_backend.egg-info/top_level.txt
+sbc_plus_backend.egg-info/zip-safe

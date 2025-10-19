@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from sbc_plus_msgs/msg/LoopConstraint.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseWithCovariance.idl"
+#include "std_msgs/msg/Header.idl"
+
+module sbc_plus_msgs {
+  module msg {
+    struct LoopConstraint {
+      std_msgs::msg::Header header;
+
+      int32 from_kf;
+
+      int32 to_kf;
+
+      geometry_msgs::msg::PoseWithCovariance rel_pose;
+
+      float inlier_ratio;
+
+      float score;
+    };
+  };
+};

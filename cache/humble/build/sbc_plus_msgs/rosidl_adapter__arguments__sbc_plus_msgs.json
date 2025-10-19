@@ -1,0 +1,9 @@
+{
+  "package_name": "sbc_plus_msgs",
+  "non_idl_tuples": [
+    "/home/user/ws/src/sbc_plus_msgs:msg/Keyframe.msg",
+    "/home/user/ws/src/sbc_plus_msgs:msg/RetrievalCandidate.msg",
+    "/home/user/ws/src/sbc_plus_msgs:msg/LoopConstraint.msg",
+    "/home/user/ws/src/sbc_plus_msgs:msg/BevGrid.msg"
+  ]
+}
